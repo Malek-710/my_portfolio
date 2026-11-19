@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Malek Addali, étudiante en Génie Logiciel">
+  <meta name="theme-color" content="#0b1120">
+  <title>Malek Addali | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <a href="#top" class="logo">MA<span>.</span></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#experience">Expérience</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <span class="badge hero-item" style="--d:.1s">Disponible pour de nouveaux projets</span>
+      <h1 class="hero-item" style="--d:.25s">Malek <span class="gradient-text">Addali</span></h1>
+      <p class="job-title hero-item" style="--d:.4s">Étudiante en Génie Logiciel (L3TI)</p>
+      <div class="hero-actions hero-item" style="--d:.55s">
+        <a href="#contact" class="btn">Me contacter</a>
+        <a href="#projects" class="btn btn-ghost">Voir mes projets</a>
+      </div>
+      <ul class="stats hero-item" style="--d:.7s">
+        <li><strong data-count="2">0</strong><span>Stages</span></li>
+        <li><strong data-count="4">0</strong><span>Projets</span></li>
+        <li><strong data-count="20" data-suffix="+">0</strong><span>Technologies</span></li>
+      </ul>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Défiler vers le bas"><span></span></a>
+  </header>
+
+  <main>
+    <section id="about" class="section reveal">
+      <h2>À propos</h2>
+      <p class="lead">Étudiante en 3ème année de Licence en Génie Logiciel à l'Université
+      Internationale de Tunis (UIT), passionnée par le développement logiciel,
+      l'intelligence artificielle et les nouvelles technologies. Curieuse,
+      autonome et motivée à apprendre, je cherche à mettre mes compétences en
+      pratique sur des projets concrets.</p>
+      <ul class="facts">
+        <li><strong>Formation</strong><span>Licence en Génie Logiciel (L3TI), UIT, 2025 – 2026</span></li>
+        <li><strong>Centres d'intérêt</strong><span>IA, nouvelles technologies</span></li>
+      </ul>
+    </section>
+
+    <section id="experience" class="section reveal">
+      <h2>Expérience</h2>
+      <div class="timeline">
+        <article class="card tl-item">
+          <h3>Stage – Bee Coders (chatbot IA)</h3>
+          <p class="meta">Tunis · 2025-2026</p>
+          <p>Stage effectué au sein de la société Bee Coders (développement logiciel
+          et solutions digitales) sur la réalisation d'un chatbot IA, avec un sujet
+          intitulé « TRAINING CENTERS SOCIAL MEDIA INSIGHTS » pour le centre de
+          formation 9antra : améliorer la stratégie de marketing sur les médias
+          sociaux de l'entreprise, sur YouTube et LinkedIn.</p>
+          <ul class="tags"><li>Chatbot IA</li><li>Social media</li><li>YouTube</li><li>LinkedIn</li></ul>
+        </article>
+        <article class="card tl-item">
+          <h3>Stage – APII (solution iTop)</h3>
+          <p class="meta">Agence de Promotion de l'Industrie et de l'Innovation (APII) · 2025-2026</p>
+          <p>Stage réalisé dans le cadre d'un projet mené avec l'Agence de Promotion
+          de l'Industrie et de l'Innovation (APII). Mise en place d'une plateforme de
+          gestion des services informatiques (ITSM) basée sur l'outil iTop (Combodo),
+          dans un environnement de test sous Windows avec la suite XAMPP. Le projet a
+          permis d'expérimenter les processus ITIL et la gestion de la CMDB.</p>
+          <ul class="tags"><li>iTop</li><li>ITSM</li><li>ITIL</li><li>CMDB</li><li>XAMPP</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Compétences</h2>
+      <h3 class="skill-group">Langages</h3>
+      <ul class="skills">
+        <li> C </li><li>Java</li><li>Python</li><li>JavaScript</li><li>HTML / CSS</li>
+      </ul>
+      <h3 class="skill-group">Frameworks &amp; outils</h3>
+      <ul class="skills">
+        <li>Jest</li><li>JUnit 5</li><li>Node.js</li><li>OpenCV</li><li>NLTK</li>
+      </ul>
+      <h3 class="skill-group">Bases de données &amp; Data</h3>
+      <ul class="skills">
+        <li>Data Warehouse</li><li>MySQL / MariaDB</li><li>PostgreSQL</li>
+      </ul>
+      <h3 class="skill-group">Méthodologies &amp; administration</h3>
+      <ul class="skills">
+        <li>Git / GitHub</li><li>Tests (ISTQB)</li><li>Cucumber</li><li>Agile</li><li>Linux (Ubuntu)</li><li>Zabbix</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projets académiques</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>MY WAY – Transport intelligent</h3>
+          <p>Projet de groupe : conception d'un Data Warehouse (schéma en étoile/flocon),
+          requêtes MDX pour l'analyse OLAP, tests unitaires avec Jest et gestion de
+          version Git/GitHub (branches, pull requests).</p>
+        </article>
+        <article class="card">
+          <h3>Indexation multimodale d'images</h3>
+          <p>Système en Python combinant indexation visuelle (OpenCV, histogrammes de
+          couleurs) et textuelle (NLP avec NLTK, TF-IDF).</p>
+        </article>
+        <article class="card">
+          <h3>Taquin (8-puzzle) avec A*</h3>
+          <p>Implémentation de l'algorithme A* en Python avec interface graphique Tkinter.</p>
+        </article>
+        <article class="card">
+          <h3>Supervision avec Zabbix</h3>
+          <p>Installation d'un serveur Zabbix sur Ubuntu avec interface web, bases
+          MySQL/MariaDB et PostgreSQL, supervision de services et dashboards de monitoring.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p class="contact-info">
+        <a href="mailto:malek.addali28@gmail.com">malek.addali28@gmail.com</a>
+        <span>·</span>
+        <a href="tel:+21693064559">93 064 559</a>
+        <span>·</span> Tunis, Tunisie
+      </p>
+      <form id="contact-form" novalidate>
+        <label for="name">Nom</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit" class="btn"><span class="btn-label">Envoyer</span><span class="spinner" aria-hidden="true"></span></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Malek Addali. Tous droits réservés.</p>
+  </footer>
+
+  <button class="to-top" aria-label="Retour en haut">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
