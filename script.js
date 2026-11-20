@@ -2,6 +2,24 @@ document.documentElement.classList.add('js');
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// ---------- Dark / light theme (saved in localStorage) ----------
+const themeBtn = document.querySelector('.theme-toggle');
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  themeBtn.textContent = theme === 'dark' ? '☀️' : '🌙';
+  themeBtn.setAttribute('aria-pressed', String(theme === 'dark'));
+  if (themeMeta) themeMeta.content = theme === 'dark' ? '#0b1120' : '#f8fafc';
+}
+applyTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
+
+themeBtn.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
+  try { localStorage.setItem('theme', next); } catch (e) { /* storage unavailable */ }
+});
+
 // ---------- Mobile menu ----------
 const toggle = document.querySelector('.nav-toggle');
 const links = document.querySelector('.nav-links');
